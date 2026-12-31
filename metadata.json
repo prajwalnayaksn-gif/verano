@@ -1,0 +1,6 @@
+{
+  "name": "Café Verano",
+  "description": "High-end single-page experience for Café Verano in Tilakwadi, Belagavi — artisan shakes, fresh bakes, 3D signature dish showcase, and instant table reservations under the starlight.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
